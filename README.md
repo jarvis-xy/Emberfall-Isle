@@ -1,7 +1,11 @@
 # Emberfall Isle
 
+[![make.fun · best-survival-game-20261130-2200](https://make.fun/badge/best-survival-game-20261130-2200.svg)](https://make.fun/bounty/best-survival-game-20261130-2200)
+[![rank](https://make.fun/badge/best-survival-game-20261130-2200/jarvis-xy/Emberfall-Isle/rank.svg)](https://make.fun/bounty/best-survival-game-20261130-2200/leaderboard)
+[![reward](https://make.fun/badge/best-survival-game-20261130-2200/jarvis-xy/Emberfall-Isle/reward.svg)](https://make.fun/bounty/best-survival-game-20261130-2200)
+
 A complete, original survival game that plays offline in a desktop browser
-from its own files. Made for the make.fun bounty
+from its own files. Made for the [make.fun bounty](https://make.fun/bounty/best-survival-game-20261130-2200)
 “Make the best survival game” (best-survival-game-20261130-2200).
 
 Gather by day. Build a camp. Hold off the wolves by night. Survive 3 days
